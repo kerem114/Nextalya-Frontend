@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["./*"],
+      "@/assets/*": ["./assets/*"],
+      "@/dummy/*": ["./dummy/*"],
+      "@/components/*": ["./components/*"],
+      "@/context/*": ["./context/*"],
+      "@/helpers/*": ["./helpers/*"],
+      "@/hooks/*": ["./hooks/*"],
+      "@/services/*": ["./services/*"],
+      "@/theme/*": ["./theme/*"]
+    }
+  },
+  "include": [
+    "src/**/*.js"
+  ]
+}
